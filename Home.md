@@ -1,7 +1,8 @@
-透過 Raspberry Pi 發出 ibeacon 廣播的交通號誌，並且可以用網頁控制開關與參數設定，再以 Arduino + HM-10 晶片接收廣播將當前號誌輸出至LED  
+透過 Raspberry Pi 發出 ibeacon 廣播的交通號誌，並且可以用網頁控制開關與參數設定，再以 Arduino + HM-10 晶片接收廣播將當前號誌輸出至LED 
+ 
 [Raspberry Pi 實作步驟](./Raspberry-Pi-%E5%AF%A6%E4%BD%9C%E6%AD%A5%E9%A9%9F)  
-材料
 
+材料  
 1. Raspberry Pi 2 Model B
     1. microSD 16GB
     2. WiFi USB Dongle
