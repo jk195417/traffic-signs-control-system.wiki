@@ -127,10 +127,10 @@ $ sudo hciconfig hci0 leadv
 # 發送 iBeacon 廣播
 $ sudo hcitool -i hci0 cmd 0x08 0x0008 1E 02 01 1A 1A FF 4C 00 02 15 \
 $ E2 C5 6D B5 DF FB 48 D2 B0 60 D0 F5 A7 10 96 E0 \
-$ 00 00 00 00 C8 00
+$ 00 00 00 00 C8
 ~~~
 
-封包結構是由 **UUID**(16byte) + **Major**(2byte) + **Minor**(2byte) + **Tx Power**
+封包結構是由 **iBeacon Prefix**(9bytes) + **UUID**(16bytes) + **Major**(2bytes) + **Minor**(2bytes) + **Tx Power**(1byte)
   
 我們試著來解讀剛剛發送的封包內容
 
@@ -139,7 +139,7 @@ $ sudo hcitool -i hci0 cmd 0x08 0x0008 1E 02 01 1A 1A FF 4C 00 02 15 \
 E2 C5 6D B5 DF FB 48 D2 B0 60 D0 F5 A7 10 96 E0 \
 00 00 \
 00 00 \
-C8 00
+C8
 ~~~
 
 - iBeacon固定格式 `02 01 1A 1A FF 4C 00 02 15`  
