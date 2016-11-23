@@ -3,6 +3,7 @@
 # 導覽
 
 - [材料](https://github.com/jk195417/FCU-Final-Project/wiki/%E6%9D%90%E6%96%99) 
+- [參考資料](https://github.com/jk195417/FCU-Final-Project/wiki/%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99)
 
 ## Raspberry Pi
 
