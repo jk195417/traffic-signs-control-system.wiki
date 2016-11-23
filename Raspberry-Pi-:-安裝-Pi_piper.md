@@ -1,6 +1,6 @@
 pi_piper 的 github : [https://github.com/jwhitehorn/pi_piper](https://github.com/jwhitehorn/pi_piper)
 
-pi_piper這支ruby lib，其實是調用 c 的 lib bcm2835 製作而成，bcm2835 是 控制 Pi 的 GPIO
+pi_piper這支ruby lib，其實是調用 c 的 lib bcm2835 製作而成，bcm2835 可以控制 Pi 的 GPIO
 
 # 安裝 :  
 首先先下載 pi_piper gem
