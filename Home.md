@@ -19,8 +19,8 @@
 
 ## Arduino
 
--[Arduino : 說明硬體線路]  
--[Arduino : 說明主程式](https://github.com/jk195417/FCU-Final-Project/wiki/Arduino-:-%E8%AA%AA%E6%98%8E%E4%B8%BB%E7%A8%8B%E5%BC%8F)  
+- [Arduino : 說明硬體線路]()  
+- [Arduino : 說明主程式](https://github.com/jk195417/FCU-Final-Project/wiki/Arduino-:-%E8%AA%AA%E6%98%8E%E4%B8%BB%E7%A8%8B%E5%BC%8F)  
 
 ---
 ![system-construction](https://github.com/jk195417/FCU-Final-Project/blob/master/Note/system-construction.png)  
