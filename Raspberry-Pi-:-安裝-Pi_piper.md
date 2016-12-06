@@ -12,7 +12,7 @@ $ gem install pi_piper
 # 使用方法 :
 
 ```rb
-# 在 RYG.rb 程式中 require 它
+# 在 lights.rb 程式中 require 它
 require 'pi_piper'
 include PiPiper
 
