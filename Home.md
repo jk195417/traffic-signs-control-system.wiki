@@ -12,7 +12,7 @@
 - [Raspberry Pi : 說明 ibeacon.rb](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E8%AA%AA%E6%98%8E-ibeacon.rb)  
 - [Raspberry Pi : 說明 config.rb 與 config.json](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E8%AA%AA%E6%98%8E-config.rb-%E8%88%87-config.json)  
 - [Raspberry Pi : 安裝 Pi_piper](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E5%AE%89%E8%A3%9D-Pi_piper)  
-- [Raspberry Pi : 說明 RYG.rb 與 lights.rb](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E8%AA%AA%E6%98%8E-RYG.rb)  
+- [Raspberry Pi : 說明 RYG.rb 與 lights.rb](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E8%AA%AA%E6%98%8E-RYG.rb-%E8%88%87-lights.rb)  
 - [Raspberry Pi : 說明 GPIO 與 LED 線路](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E8%AA%AA%E6%98%8E-GPIO-%E8%88%87-LED-%E7%B7%9A%E8%B7%AF)  
 - [Raspberry Pi : 安裝 Sinatra 與 app.rb](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E5%AE%89%E8%A3%9D-Sinatra-%E8%88%87-app.rb)  
 - [Raspberry Pi : 安裝與設定 Passenger](https://github.com/jk195417/FCU-Final-Project/wiki/Raspberry-Pi-:-%E5%AE%89%E8%A3%9D%E8%88%87%E8%A8%AD%E5%AE%9A-Passenger)  
